@@ -1,0 +1,17 @@
+{
+  "id": "HangarPresets",
+  "description": "Adds a panel to the aircraft selection screen for saving loadouts as named presets, separately for each aircraft. Presets can be loaded, renamed, overwritten and deleted, and dragged into categories and subcategories. Hovering over one shows what's in it and anything that can't be used right now. Also widens the weapon lists so long names aren't cut off. Works with Split Pylons.",
+  "added": "2026-12-25T09:31:06Z",
+  "artifact": {
+    "fileName": "HangarPresets.dll",
+    "version": "1.2.1",
+    "category": "release",
+    "type": "plugin",
+    "gameVersion": "0.35",
+    "downloadUrl": null,
+    "hash": null,
+    "extends": null,
+    "dependencies": [],
+    "incompatibilities": []
+  }
+}
