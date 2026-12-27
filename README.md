@@ -2,6 +2,10 @@
 
 A Nuclear Option mod that adds a panel to the aircraft selection screen for saving loadouts as named presets.
 
+![Hovering over a preset shows what is in it](images/presets.jpg)
+
+Adds the panel on the right. Here the mouse is over the preset *12x AGM-48*, which shows what is in it.
+
 - Each aircraft has its own presets.
 - Load, rename, overwrite or delete them. The mod asks before it overwrites or deletes anything.
 - Sort them into categories and subcategories by dragging. Double-click a preset to load it.
